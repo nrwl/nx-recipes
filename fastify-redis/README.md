@@ -23,7 +23,7 @@ Outline the structure of the example, the relevant part people should go and loo
 
 This project requires a [Redis Stack Server](https://redis.io/docs/stack/use-cases/) with [RediSearch](https://redis.io/docs/stack/search/) installed. If you have [Docker](https://www.docker.com/products/docker-desktop/) installed, running `npm run db` will start an instance for you. Optionally, using [Redis Cloud](https://redis.com/try-free/)
 
-The installed version uses [redis/redis-stack docker image](https://redis.io/docs/stack/get-started/install/docker/#redisredis-stack) which contains a web version of [RedisInsight](https://redis.com/redis-enterprise/redis-insight/) which can be helpful for local development and debugging of Redis.
+The installed version uses [redis/redis-stack docker image](https://redis.io/docs/latest/operate/oss_and_stack/install/install-stack/docker/) which contains a web version of [RedisInsight](https://redis.com/redis-enterprise/redis-insight/) which can be helpful for local development and debugging of Redis.
 
 1. Clone the repo
 1. Install dependencies (`npm i`)
